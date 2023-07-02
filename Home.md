@@ -20,19 +20,6 @@ The scope of the Sproutopia baby development tracking system encompasses a wide 
     <li>Provide visual representations and growth charts to visualize progress over time.</li>
 </ul>
 </li>
-    <li style="font-weight: bold;"><strong>Milestone Tracking:</strong>
-<ul>
-    <li>Facilitate the tracking of developmental milestones, including cognitive, motor, and social milestones.</li>
-    <li>Offer educational resources and tips for parents to support their child&apos;s progress in reaching milestones.</li>
-    <li>Allow users to record and share special moments and achievements.</li>
-</ul>
-</li>
-    <li style="font-weight: bold;"><strong>Feeding and Sleeping Patterns:</strong>
-<ul>
-    <li>Allow tracking of feeding times, durations, and types (breastfeeding, bottle feeding, solid foods).</li>
-    <li>Enable tracking of sleep patterns, including sleep duration, nap times, and sleep quality.</li>
-</ul>
-</li>
     <li style="font-weight: bold;"><strong>Developmental Assessments:</strong>
 <ul>
     <li>Provide tools for conducting developmental assessments and screenings.</li>
@@ -43,12 +30,6 @@ The scope of the Sproutopia baby development tracking system encompasses a wide 
 <ul>
     <li>Allow scheduling and tracking of doctor&apos;s appointments, check-ups, and important events.</li>
     <li>Send reminders and notifications to help parents stay organized.</li>
-</ul>
-</li>
-    <li style="font-weight: bold;"><strong>Community and Support:</strong>
-<ul>
-    <li>Foster a supportive community by allowing users to connect with other parents, share experiences, and seek advice.</li>
-    <li>Provide access to educational resources, articles, and expert advice on various aspects of baby development.</li>
 </ul>
 </li>
 </ol>
@@ -74,12 +55,9 @@ Sproutopia aims to provide a user-friendly interface accessible to users with va
 The Sproutopia baby development tracking system offers a range of services to support parents and caregivers in monitoring and nurturing their baby's growth and development. Some key services provided by Sproutopia include:
 <ol>
     <li><strong>Growth Tracking:</strong> Sproutopia allows users to record and track essential growth parameters, such as height, weight, and head circumference. It provides visual representations and growth charts to help parents monitor their baby&apos;s progress over time.</li>
-    <li><strong>Milestone Tracking: </strong>The platform enables users to track developmental milestones, including cognitive, motor, and social milestones. It provides guidance and educational resources to help parents understand and support their child&apos;s development.</li>
     <li><strong>Health Tracking:</strong> Sproutopia facilitates the tracking of health-related information, such as vaccinations, allergies, and medical history. Users can maintain a comprehensive record of their baby&apos;s health and share it with healthcare professionals as needed.</li>
-    <li><strong>Feeding and Sleeping Patterns:</strong> The system allows parents to track feeding times, durations, and types, including breastfeeding, bottle feeding, and solid foods. It also enables tracking of sleep patterns, including sleep duration, nap times, and sleep quality.</li>
     <li><strong>Developmental Assessments:</strong> Sproutopia provides tools for conducting developmental assessments and screenings. It helps parents evaluate their baby&apos;s progress and offers personalized recommendations based on the assessments.</li>
     <li><strong>Appointment and Reminder Management:</strong> The platform includes features for scheduling and tracking doctor&apos;s appointments, check-ups, and important events. It sends reminders and notifications to help parents stay organized and manage their baby&apos;s healthcare needs.</li>
-    <li><strong>Community and Support:</strong> Sproutopia fosters a community of parents and caregivers, allowing users to connect, share experiences, and seek advice. It provides access to educational resources, articles, and expert advice on various aspects of baby development.</li>
 </ol>
 
 Sproutopia aims to offer a comprehensive suite of services that empower parents with insights, support, and tools to provide the best possible care for their baby's growth and development.
