@@ -5,6 +5,26 @@
 <br>
 <p align="center"><img align="center" alt="GIF" src="https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/Front-End/src/assets/Sproutopia_navbar_logo.png"></p>
 
+## Table of Contents
+- [Introduction](#introduction)
+- [Problem](#problem)
+- [Proposed Solution](#proposed-solution)
+- [Features And Functionalities](#features-and-functionalities)
+  - [Basic Features](#basic-features)
+  - [Additional Features](#additional-features)
+- [Intended Users](#intended-users)
+- [Tech-Stack](#tech-stack)
+- [High-Level Architecture](#high-level-architecture)
+- [User Interface](#user-interface)
+  - [Home Page](#home-page)
+  - [SignUp](#signup)
+  - [Login](#login)
+  - [Parent Dashboard](#parent-dashboard)
+  - [Doctor Dashboard](#doctor-dashboard)
+- [Team](#team)
+  - [Group 9](#group-9)
+  - [Group 16](#group-16)
+
 ## Introduction
 
 Welcome to Sproutopia, a software development project focused on creating a comprehensive baby development tracking system. Sproutopia aims to provide a user-friendly and feature-rich platform that enables parents and caregivers to monitor and track the growth, milestones, and well-being of their little ones. By leveraging the power of technology, Sproutopia aims to simplify the process of tracking and understanding a baby's development journey, empowering parents with valuable insights and personalized guidance. With an intuitive interface, data visualization, and an extensive range of tracking capabilities, Sproutopia strives to be the go-to software solution for parents seeking a holistic approach to monitoring their baby's progress. Join us on this exciting journey as we build Sproutopia and unlock new possibilities in baby development tracking. Together, let's embark on an incredible adventure of nurturing and supporting the growth of our little sprouts in the digital age.
