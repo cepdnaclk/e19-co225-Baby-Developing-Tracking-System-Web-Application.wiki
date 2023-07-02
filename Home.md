@@ -9,32 +9,41 @@
 
 Welcome to Sproutopia, a software development project focused on creating a comprehensive baby development tracking system. Sproutopia aims to provide a user-friendly and feature-rich platform that enables parents and caregivers to monitor and track the growth, milestones, and well-being of their little ones. By leveraging the power of technology, Sproutopia aims to simplify the process of tracking and understanding a baby's development journey, empowering parents with valuable insights and personalized guidance. With an intuitive interface, data visualization, and an extensive range of tracking capabilities, Sproutopia strives to be the go-to software solution for parents seeking a holistic approach to monitoring their baby's progress. Join us on this exciting journey as we build Sproutopia and unlock new possibilities in baby development tracking. Together, let's embark on an incredible adventure of nurturing and supporting the growth of our little sprouts in the digital age.
 
-## Project Scope
+## Problem:
 
-The scope of the Sproutopia baby development tracking system encompasses a wide range of features and functionalities designed to cater to the needs of parents and caregivers. The primary objectives of the project include:
-<ol>
-    <li style="font-weight: bold;"><strong>Growth and Health Tracking:</strong>
-<ul>
-    <li>Capture and monitor essential growth parameters such as height, weight, and head circumference.</li>
-    <li>Enable tracking of health-related information such as vaccinations, allergies, and medical history.</li>
-    <li>Provide visual representations and growth charts to visualize progress over time.</li>
-</ul>
-</li>
-    <li style="font-weight: bold;"><strong>Developmental Assessments:</strong>
-<ul>
-    <li>Provide tools for conducting developmental assessments and screenings.</li>
-    <li>Generate personalized reports and recommendations based on the assessments.</li>
-</ul>
-</li>
-    <li style="font-weight: bold;"><strong>Appointment and Reminder Management:</strong>
-<ul>
-    <li>Allow scheduling and tracking of doctor&apos;s appointments, check-ups, and important events.</li>
-    <li>Send reminders and notifications to help parents stay organized.</li>
-</ul>
-</li>
-</ol>
+Tracking a baby's development can be challenging and time-consuming for parents and caregivers. It often involves manually recording and organizing various data points, such as growth parameters, health information, and developmental milestones. Additionally, accessing personalized recommendations and resources for supporting a baby's development can be difficult.
 
-The project scope will also involve ensuring data security and privacy, a user-friendly interface, mobile compatibility for on-the-go access, and potential integration with wearable devices for data synchronization.
+## Proposed Solution:
+<ul>
+   <li>Sproutopia offers a solution to these challenges by leveraging technology to simplify the process of tracking and understanding a baby's development journey. The platform provides an intuitive interface and a wide range of features and functionalities to cater to the needs of parents and caregivers.</li>
+<li>With Sproutopia, users can easily capture and monitor essential growth parameters like height, weight, and head circumference. They can track health-related information such as vaccinations, allergies, and medical history, all in one place. Visual representations and growth charts are available to help parents visualize their baby's progress over time.</li>
+<li>In addition, Sproutopia offers appointment and reminder management features, allowing users to schedule and track doctor's appointments, check-ups, and important events. Reminders and notifications are sent to help parents stay organized and manage their baby's healthcare needs effectively.</li>
+<li>The primary users of Sproutopia are parents, caregivers, healthcare professionals, educators, and researchers. The platform aims to create a supportive community where users can collaborate, share knowledge, and support each other in their baby's development journey.</li>
+</ul>
+By providing a comprehensive suite of services, including growth tracking, health tracking, developmental assessments, and appointment management, Sproutopia empowers parents and caregivers with valuable insights, personalized recommendations, and a convenient way to record and cherish their child's developmental journey.
+
+</ul>
+
+
+## Features And Functionalities
+
+### Basic Features
+
+<ul>
+    <li>Register babies in the application with babies’ details</li>
+    <li>Height and Weight Tracker</li>
+    <li>Vaccination Scheduling</li>
+    <li>Notifications Service</li>
+    <li>Connect Parents with Doctors and Midwifes</li>
+</ul>
+
+### Additional Features
+
+<ul>
+    <li>Authentication and Security</li>
+    <li>Appoinment Management</li>
+    <li>Admin Panel</li>
+</ul>
 
 
 ## Intended Users
@@ -49,16 +58,23 @@ The Sproutopia baby development tracking system is designed to cater to the foll
 
 Sproutopia aims to provide a user-friendly interface accessible to users with varying levels of technological expertise. It strives to create a supportive community for parents and caregivers, fostering collaboration, knowledge sharing, and support among users.
 
+## User Interface
+### Home Page
+-----------------------------------------------------------------------
+![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/Homepage.jpeg)
 
-## Services
+### SignUp
+-----------------------------------------------------------------------
+![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/SignUp.jpeg)
 
-The Sproutopia baby development tracking system offers a range of services to support parents and caregivers in monitoring and nurturing their baby's growth and development. Some key services provided by Sproutopia include:
-<ol>
-    <li><strong>Growth Tracking:</strong> Sproutopia allows users to record and track essential growth parameters, such as height, weight, and head circumference. It provides visual representations and growth charts to help parents monitor their baby&apos;s progress over time.</li>
-    <li><strong>Health Tracking:</strong> Sproutopia facilitates the tracking of health-related information, such as vaccinations, allergies, and medical history. Users can maintain a comprehensive record of their baby&apos;s health and share it with healthcare professionals as needed.</li>
-    <li><strong>Developmental Assessments:</strong> Sproutopia provides tools for conducting developmental assessments and screenings. It helps parents evaluate their baby&apos;s progress and offers personalized recommendations based on the assessments.</li>
-    <li><strong>Appointment and Reminder Management:</strong> The platform includes features for scheduling and tracking doctor&apos;s appointments, check-ups, and important events. It sends reminders and notifications to help parents stay organized and manage their baby&apos;s healthcare needs.</li>
-</ol>
+### Login
+-----------------------------------------------------------------------
+![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/Login.jpeg)
 
-Sproutopia aims to offer a comprehensive suite of services that empower parents with insights, support, and tools to provide the best possible care for their baby's growth and development.
+### Parent Dashboard
+-----------------------------------------------------------------------
+![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/Parent_Dashboard.gif)
 
+### Doctor Dashboard
+-----------------------------------------------------------------------
+![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/Doctor_Dashboard.gif)
