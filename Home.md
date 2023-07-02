@@ -113,3 +113,20 @@ the entry point for new users who want to create an account and access the platf
 </ul>
 
 ![](https://github.com/cepdnaclk/e19-co225-Baby-Developing-Tracking-System-Web-Application/blob/main/docs/images/Doctor_Dashboard.gif)
+
+
+## Team
+### Group 9
+
+-  E/19/008 Adhikari R.A.J.C. [email](mailto:e19008@eng.pdn.ac.lk)
+-  E/19/009 Adikari A.M.K.M. [email](mailto:e19009@eng.pdn.ac.lk)
+-  E/19/063 Dassanayake D.M.G.S. [email](mailto:e19063@eng.pdn.ac.lk)
+-  E/19/074 Dharmarathne B.A.M.I.E. [email](mailto:e19074@eng.pdn.ac.lk)
+
+### Group 16
+
+-  E/19/087 Dissanayaka M.A.S.R. [email](mailto:e19087@eng.pdn.ac.lk)
+-  E/19/260 Neranji W.K.G.A.G. [email](mailto:e19260@eng.pdn.ac.lk)
+-  E/19/264 Nishantha R.P.T. [email](mailto:e19264@eng.pdn.ac.lk)
+-  E/19/465 Dilshan R.M.S. [email](mailto:e19465@eng.pdn.ac.lk)
+  
